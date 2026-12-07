@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "minecarts-renewed",
+	"version": "${version}",
+	"name": "Minecarts Renewed",
+	"description": "Couple vanilla minecarts with iron chains and drive them as one train.",
+	"license": "CC0-1.0",
+	"icon": "assets/minecarts-renewed/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.minecartsrenewed.MinecartsRenewed"
+		],
+		"client": [
+			"com.minecartsrenewed.client.MinecartsRenewedClient"
+		]
+	},
+	"mixins": [
+		"minecarts-renewed.mixins.json",
+		{
+			"config": "minecarts-renewed.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
